@@ -25,7 +25,7 @@ The aim of this project is the proposal of a real time vision system for its app
 Just clone the repo:
 
 ```
-git clone https://github.com/aabdelfattah/alhaitham-hardware.git
+git clone https://github.com/MKamalll/alhaitham-hardware.git
 ```
 
 1. Import the selected project from the repository to the local drive.
@@ -45,6 +45,13 @@ That's it. Its ready to go.
 
 Download the SOF to the DE2-115 , and run the software from NIOS II IDE .
 
+
+## My Role
+
+- Implementation of the main algorithm using OpenCV Lib
+- Ported algorithm to NIOS II embedded processor platform
+- Profiled, analyzed the worst case execution time (WCET) of the code
+- Designed a multiprocessor system to replace the WCET path of the code to increase the speed of execution to meet the real-time constraints of the algorithm
 
 ## Contribute
 
